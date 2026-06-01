@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+
+# environment files
+.env
+.env.local
+.env.development
+.env.production
+
+# logs
+*.log
+logs/
+
+# build
+dist/
+build/
+
+# uploads
+uploads/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# temp
+.cache/
+temp/
+tmp/
+
+# coverage
+coverage/
